@@ -13,9 +13,9 @@ It suggests movies based on the genre entered by the user.
 
  3. Technologies Used
     
-      1)Python 🐍
+      1)Python 
     
-      2)Pandas 📊
+      2)Pandas 
 
 Author:
 Sakshi Bondre
